@@ -9,13 +9,16 @@
 
 	<!-- Adăugați pachetele din NuGet Package Manager (ultima versiune stabilă). -->
 	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.VectorData.InMemory" Version="1.0.1" />
 		<PackageReference Include="Google.Protobuf" Version="3.36.2" />
 		<PackageReference Include="Grpc.Net.Client" Version="2.85.0" />
 		<PackageReference Include="Grpc.Tools" Version="2.86.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
+		<PackageReference Include="Microsoft.Extensions.AI" Version="11.1.0" />
 		<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
+		<PackageReference Include="OllamaSharp" Version="5.5.2" />
 	</ItemGroup>
 
 	<ItemGroup>
